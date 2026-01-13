@@ -1,0 +1,19 @@
+.kanban-board {
+  display: flex;
+  gap: 16px;
+  padding: 16px;
+}
+
+.kanban-column {
+  flex: 1;
+  background: #f4f4f4;
+  padding: 10px;
+  border-radius: 6px;
+}
+
+.task-card {
+  background: white;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 4px;
+}
